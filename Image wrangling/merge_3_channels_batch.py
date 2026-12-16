@@ -97,7 +97,6 @@ for i in range(0, len(C1)):
 	IJ.saveAs(impMerge, "Tiff", os.path.join(outputDir, outputName))
 
 	# clean up
-	# clean up
 	imp1.close()
 	imp2.close()
 	imp3.close()
@@ -105,8 +104,8 @@ for i in range(0, len(C1)):
 	imp2 = None
 	imp3 = None
 	
-	win = wm.getWindow(outputName)
-	win.close()
+	#win = wm.getWindow(outputName)
+	#win.close()
 	IJ.run("Collect Garbage")
 
 #  Record end time
